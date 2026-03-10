@@ -1,0 +1,17 @@
+{
+ "complexity": {
+  "Low complexity": 1,
+  "Medium": 2,
+  "High": 3
+ },
+ "customer_attitude": {
+  "Positive": 1,
+  "Neutral": 2,
+  "Challenging": 3
+ },
+ "cost_risk": {
+  "Sales margin >10% above target": 1,
+  "Sales margin 1-9% above target": 2,
+  "At or below target": 3
+ }
+}
